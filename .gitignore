@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+models/*.joblib
+models/metrics.json
+data/Indian_House_Price_Dataset.csv
